@@ -3,10 +3,17 @@
 # home: false keeps an item off the home page (Recently and News) but on the News page.
 # Dates below come from the CV and arXiv identifiers; refine day/month where marked TODO.
 
+- date: 2026-11-01
+  precision: year
+  title: "Agent Normal Form accepted at CIDR 2027"
+  body: "“Agent Normal Form: A Semantic Substrate for Agent Data” gives agent data what normal forms gave relational data. CIDR 2027, Amsterdam, January 2027."
+  link: /publications/
+  # TODO: set the month of acceptance and change precision to month.
+
 - date: 2026-10-04
   precision: month
   title: "Dagstuhl Seminar 26411: Large Language Models Meet Knowledge Graphs"
-  body: "Invited participant in the Dagstuhl Seminar on LLMs and knowledge graphs (Schloss Dagstuhl, Germany, October 4–9, 2026), which sets a research roadmap for LLM-enhanced knowledge graphs, KG-enhanced LLMs and neuro-symbolic applications."
+  body: "Invited participant in the Dagstuhl Seminar on LLMs and knowledge graphs (Schloss Dagstuhl, Germany, October 4–9, 2026). Led the Knowledge Infrastructure for Agent Ecosystems group and co-authored the seminar report."
   link: https://www.dagstuhl.de/26411
 
 - date: 2026-09-19
@@ -17,8 +24,8 @@
 
 - date: 2026-09-19
   precision: month
-  title: "Demonstration Chair of VLDB 2027"
-  body: "Essam Mansour will serve as Demonstration Chair for VLDB 2027, alongside his term as General Chair of IEEE ICDE 2026."
+  title: "Demonstration PC Co-Chair of VLDB 2027"
+  body: "Essam Mansour will serve as Demonstration PC Co-Chair of VLDB 2027."
   link: /service/
   # TODO: set the month the appointment was announced if it was earlier than September 2026.
 
@@ -26,7 +33,7 @@
   precision: month
   title: "Three PhD students and one MSc student join CoDS"
   home: false   # shown on the News page only
-  body: "Yomna Gharib, Loubna Guelmani and Qizhi Wang (PhD) and Farbod Aminnezhad (MSc) start in September 2026, working on agent security, governed memory, validation of agent-generated code, and action contracts."
+  body: "Yomna Elsayed, Loubna Guelmani and Qizhi Wang (PhD) and Farbod Aminnezhad (MSc) start in September 2026, working on agent security, governed memory, validation of agent-generated code, and action contracts."
   link: /team/
 
 - date: 2026-06-01
@@ -35,10 +42,16 @@
   body: "With Saeed Fathollahzadeh and Matthias Boehm. Up to 16× faster than native PostgreSQL, MySQL and DuckDB across eight benchmarks."
   link: https://arxiv.org/abs/2606.20853
 
+- date: 2026-06-01
+  precision: month
+  title: "Editor of the ACM SIGMOD Blog"
+  body: "Essam Mansour joins the editorial team of the ACM SIGMOD Blog."
+  link: /service/
+
 - date: 2026-05-01
   precision: month
-  title: "General Chair of IEEE ICDE 2026, Montreal"
-  body: "Essam Mansour served as General Chair with Fei Chiang, and joined the panel “What can agents do for databases?” with Fatma Özcan, Wenjie Zhang, Aditya Parameswaran and Bolin Ding."
+  title: "General Co-Chair of IEEE ICDE 2026, Montreal"
+  body: "Essam Mansour served as General Co-Chair with Fei Chiang, and joined the panel “What can agents do for databases?” with Fatma Özcan, Wenjie Zhang, Aditya Parameswaran and Bolin Ding."
   link: /service/
 
 - date: 2026-05-01
@@ -63,7 +76,7 @@
 - date: 2026-01-01
   precision: year
   title: "Saeed Fathollahzadeh and Reham Omar complete their PhDs"
-  body: "Saeed (co-supervised with Matthias Boehm) is now a postdoctoral scholar at the University of Waterloo."
+  body: "Reham's thesis was graded Outstanding. Saeed (co-supervised with Matthias Boehm) defended in August 2026 and is now a postdoctoral scholar at the University of Waterloo."
   link: /team/
   # TODO: add months of the two defences.
 

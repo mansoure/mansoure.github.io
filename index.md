@@ -1,8 +1,8 @@
 ---
 layout: default
 home: true
-title: "Essam Mansour: agents that operate safely on organizational data"
-description: "Essam Mansour, Tenured Associate Professor at Concordia University and Head of the CoDS Lab. General Chair of IEEE ICDE 2026. Builds AI agents that operate safely on organizational data, grounding their architecture in data systems and knowledge graphs to automate enterprise operations."
+title: "Essam Mansour: data systems for AI agents"
+description: "Essam Mansour, Tenured Associate Professor at Concordia University and Head of the CoDS Lab. General Co-Chair of IEEE ICDE 2026. Builds data systems that let AI agents work on an organization's data safely, correctly, and at low cost."
 ---
 
 <ul class="recently" aria-label="Recently">
@@ -14,7 +14,7 @@ description: "Essam Mansour, Tenured Associate Professor at Concordia University
 </ul>
 
 <h2>What we work on</h2>
-<p>Agents have no governed way to accumulate what an organization knows, and no way to establish that what they accumulated is trustworthy. We work on this at the data layer, and release our systems open source through <a href="https://github.com/CoDS-GCS">CoDS-GCS</a>.</p>
+<p>AI agents need what applications got from databases: a governed data layer for what they learn, share, and do. We build data systems that let agents work on an organization's data safely, correctly, and at low cost. One line guides the program: fix the model, engineer the harness, govern the knowledge. We release our systems open source through <a href="https://github.com/CoDS-GCS">CoDS-GCS</a>.</p>
 <ul class="rows plain">
 {%- for t in site.data.thrusts %}
   <li><a class="name" href="/research/#{{ t.id }}">{{ t.title }}</a><span class="d">{{ t.short }}</span></li>

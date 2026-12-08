@@ -3,8 +3,8 @@ url: https://emansour.com
 baseurl: ""
 description: >-
   Essam Mansour, Tenured Associate Professor at Concordia University and Head of the CoDS Lab.
-  He builds agents that operate safely on organizational data: governed memory, action contracts,
-  validation of agent-generated code, and agent security.
+  He builds data systems that let AI agents work on an organization's data safely, correctly, and at low cost:
+  knowledge infrastructure, agent harnesses for database engines, and the security and safety of agentic systems.
 author: Essam Mansour
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
@@ -23,6 +23,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - node_modules
+  - mockups
+  - Claude outputs
 
 defaults:
   - scope: { path: "" }

@@ -16,18 +16,24 @@
       year: 2026
       links: [ { l: arXiv, u: "https://arxiv.org/abs/2605.26252" }, { l: Code, u: "https://github.com/CoDS-GCS/MemState" } ]
     - id: A3
+      authors: "Ran Bai, Essam Mansour, Gao Cong, Xun Xue, Di Yang, Yang Ren"
+      title: "Agent Normal Form: A Semantic Substrate for Agent Data"
+      venue: "Conference on Innovative Data Systems Research (CIDR), to appear"
+      year: 2027
+      links: []
+    - id: A4
       authors: "Reham Omar*, Abdelghny Orogat*, Ibrahim Abdelaziz, Omij Mangukiya*, Panos Kalnis, Essam Mansour"
       title: "Chatty-KG: A Multi-Agent AI System for On-Demand Conversational Question Answering over Knowledge Graphs"
       venue: "Proceedings of the ACM on Management of Data (SIGMOD)"
       year: 2026
       links: [ { l: arXiv, u: "https://arxiv.org/abs/2511.20940" }, { l: Code, u: "https://github.com/CoDS-GCS/Chatty-KG" } ]
-    - id: A4
+    - id: A5
       authors: "Ahmed Aly*, Essam Mansour, Amr Youssef"
       title: "OCR-APT: Reconstructing APT Stories from Audit Logs using Subgraph Anomaly Detection and LLMs"
       venue: "ACM Conference on Computer and Communications Security (CCS)"
       year: 2025
       links: [ { l: arXiv, u: "https://www.arxiv.org/abs/2510.15188" }, { l: Code, u: "https://github.com/CoDS-GCS/OCR-APT" } ]
-    - id: A5
+    - id: A6
       authors: "Ahmed Aly*, Shahrear Iqbal, Amr Youssef, Essam Mansour"
       title: "MEGR-APT: A Memory-Efficient APT Hunting System Based on Attack Representation Learning"
       venue: "IEEE Transactions on Information Forensics and Security (TIFS)"

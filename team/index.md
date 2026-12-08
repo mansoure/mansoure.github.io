@@ -2,14 +2,14 @@
 title: Team
 description: "Current members of the CoDS Lab at Concordia University, and graduated students with their current positions at Mila–McGill, Verily, the University of Waterloo, IBM, National Bank of Canada, Desjardins and Snowflake."
 heading: "Team"
-lede: "The Concordia Data Systems (CoDS) Lab: one postdoctoral researcher, five PhD students, one MSc student and one undergraduate researcher."
+lede: "The Concordia Data Systems (CoDS) Lab: one postdoctoral researcher, five PhD students, two MSc students (one incoming) and one undergraduate researcher."
 ---
 
 {%- comment %} Topic strings may end in "(co-supervised with X)"; that part is shown on its own line. {% endcomment %}
 
 ## Current members
 
-{% assign groups = "postdoc|Postdoctoral researcher,phd|PhD students,msc|Master’s student,undergrad|Undergraduate researcher" | split: "," %}
+{% assign groups = "postdoc|Postdoctoral researcher,phd|PhD students,msc|Master’s students,undergrad|Undergraduate researcher" | split: "," %}
 {%- for g in groups %}
 {%- assign gp = g | split: "|" %}
 <h3>{{ gp[1] }}</h3>

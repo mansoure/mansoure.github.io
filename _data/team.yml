@@ -4,19 +4,20 @@
 postdoc:
   - name: Dr. Abdelghny Orogat
     role: Postdoctoral researcher
-    topic: "The role of agentic AI in enterprise systems"
+    topic: "Agentic AI in enterprise systems and governed agent memory"
     until: "2025 to present"
     work: "MAFBench, MemState, Chatty-KG"
 
 phd:
-  - { name: Ahmed Aly, role: PhD, topic: "Agent security (co-supervised with Amr Youssef)", until: "to 2027", work: "OCR-APT, MEGR-APT" }
+  - { name: Ahmed Aly, role: PhD, topic: "Graph learning and LLMs for threat intelligence and agent security (co-supervised with Amr Youssef)", until: "to 2027", work: "OCR-APT, MEGR-APT" }
   - { name: Waleed Afandi, role: PhD, topic: "Graph foundation models for agents (co-supervised with Ashraf Aboulnaga)", until: "to 2027", work: "KG-WISE, KGNet" }
-  - { name: Yomna Gharib, role: PhD, topic: "Agentic security (co-supervised with Amr Youssef)", until: "2026 to 2030", work: "" }
-  - { name: Loubna Guelmani, role: PhD, topic: "Agent harness and long-term memory", until: "2026 to 2030", work: "" }
-  - { name: Qizhi Wang, role: PhD, topic: "Sustainable and trustworthy agentic specialization of database engines and enterprise data workflows", until: "2026 to 2030", work: "" }
+  - { name: Yomna Elsayed, role: PhD, topic: "Security of agentic systems (co-supervised with Amr Youssef)", until: "2026 to 2030", work: "" }
+  - { name: Loubna Guelmani, role: PhD, topic: "Long-term agent memory and agent harnesses", until: "2026 to 2030", work: "" }
+  - { name: Qizhi Wang, role: PhD, topic: "Agent harnesses for database engines: sustainable and trustworthy specialization of engines and enterprise data workflows", until: "2026 to 2030", work: "Intarsia (lead)" }
 
 msc:
-  - { name: Farbod Aminnezhad, role: MSc, topic: "Action contracts", until: "2026 to 2028", work: "" }
+  - { name: Farbod Aminnezhad, role: MSc, topic: "Action contracts and governed mediation for agents", until: "2026 to 2028", work: "" }
+  - { name: Ruochen Qiao, role: MSc, topic: "Testing and verification of agentic systems", until: "incoming", work: "" }
 
 undergrad:
   - { name: Ana Rostam, role: Undergraduate, topic: "Agentic workflow automation (co-supervised with Dr. Abdelghny Orogat)", until: "", work: "MAFBench" }
@@ -45,8 +46,8 @@ phd_alumni:
     work: "KGQAn (SIGMOD 2023), Chatty-Gen (SIGMOD 2025), Chatty-KG (SIGMOD 2026)"
 
 msc_alumni:
-  - { name: Omijkumar Mangukiya, degree: MSc, year: "", where: "Software Engineer, AI/Data, IBM Canada Software Lab, Toronto", work: "Chatty-Gen, Chatty-KG" }          # TODO: graduation year
-  - { name: Niki Monjazeb, degree: MSc, year: "", where: "Data Scientist, Desjardins", work: "KGLiDS" }                                # TODO: graduation year
+  - { name: Omijkumar Mangukiya, degree: MSc, year: "2025", where: "Software Engineer, AI/Data, IBM Canada Software Lab, Toronto", work: "Chatty-Gen, Chatty-KG" }
+  - { name: Niki Monjazeb, degree: MSc, year: "2024", where: "Data Scientist, Desjardins", work: "KGLiDS" }
   - { name: Shubham Vashisth, degree: MSc, year: "2023", where: "PhD student, McGill", work: "KGLiDS" }
   - { name: Ishika Dhall, degree: MSc, year: "2023", where: "Senior AI Scientist, National Bank of Canada", work: "KGQAn" }
   - { name: Ahmed Helal, degree: MSc, year: "2021", where: "Software Engineer, Snowflake", work: "KGLiDS, KGLac demo (VLDB 2021)" }

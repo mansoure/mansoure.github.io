@@ -6,7 +6,7 @@ redirect_from:
 heading: "Curriculum vitae"
 ---
 
-<p><a href="/cv/mansour-cv.pdf"><strong>Download the full CV (PDF)</strong></a> <span class="sub">· last updated September 2026</span></p>
+<p><a href="/cv/mansour-cv.pdf"><strong>Download the full CV (PDF)</strong></a> <span class="sub">· last updated December 2026</span></p>
 
 ## Positions
 
@@ -27,9 +27,9 @@ heading: "Curriculum vitae"
 
 ## Funded research
 
-Approximately CAD 3M in competitive funding from federal and industry sources.
+Research programs totalling CAD 2.83M, of which CAD 1.14M is attributable to me.
 
-- NSERC CREATE, “Sustainable Data Systems for Data Science.” Theme lead and co-investigator, 2024 to 2030.
+- NSERC CREATE, “SustainSys: Sustainable Data Systems for Data Science.” Co-PI, 2024 to 2030.
 - NSERC Discovery Grant, “Systems and Algorithms for Integrating LLMs and GNNs into Data Science and Knowledge Graph Platforms.” PI, 2025 to 2030. Previously “Systems and Algorithms for Easy-to-use Federated Data Science,” 2020 to 2025.
 - NRC Canada, “Cybersecurity Framework for the Digitized Construction Industry.” Co-investigator, 2025 to 2028.
 - Concordia University Faculty Research Support Funds, PI, 2020 to 2027. MITACS partnerships with Qohash, National Bank of Canada and RBC Borealis AI, PI, 2022 to 2024.

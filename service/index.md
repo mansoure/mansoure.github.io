@@ -1,16 +1,16 @@
 ---
 title: Service and Leadership
-description: "Conference leadership, program committees, editorial roles, awards and invited talks by Essam Mansour, including General Chair of IEEE ICDE 2026, Demonstration Chair of VLDB 2027 and Editor of the ACM SIGMOD Blog."
+description: "Conference leadership, program committees, editorial roles, awards and invited talks by Essam Mansour, including General Co-Chair of IEEE ICDE 2026, Demonstration PC Co-Chair of VLDB 2027 and Editor of the ACM SIGMOD Blog."
 heading: "Service and leadership"
 ---
 
 ## Leadership and seminars
 
 <dl class="kv">
-  <dt>Ongoing</dt><dd><strong>Editor, ACM SIGMOD Blog.</strong></dd>
-  <dt>2027</dt><dd><strong>Demonstration Chair, VLDB 2027.</strong></dd>
-  <dt>October 2026</dt><dd><strong>Dagstuhl Seminar 26411</strong>, “<a href="https://www.dagstuhl.de/26411">Large Language Models Meet Knowledge Graphs</a>” (Schloss Dagstuhl, October 4–9, 2026). Invited participant.</dd>
-  <dt>May 2026</dt><dd><strong>General Chair, IEEE ICDE 2026</strong> (Montreal), the flagship data engineering conference, with Fei Chiang.</dd>
+  <dt>Since June 2026</dt><dd><strong>Editor, ACM SIGMOD Blog.</strong></dd>
+  <dt>2027</dt><dd><strong>Demonstration PC Co-Chair, VLDB 2027.</strong></dd>
+  <dt>October 2026</dt><dd><strong>Dagstuhl Seminar 26411</strong>, “<a href="https://www.dagstuhl.de/26411">Large Language Models Meet Knowledge Graphs</a>” (Schloss Dagstuhl, October 4–9, 2026). Invited participant; led the <em>Knowledge Infrastructure for Agent Ecosystems</em> group and co-authored the seminar report.</dd>
+  <dt>May 2026</dt><dd><strong>General Co-Chair, IEEE ICDE 2026</strong> (Montreal), the flagship data engineering conference, with Fei Chiang.</dd>
   <dt>May 2026</dt><dd><strong>ICDE 2026 panel</strong>, “What can agents do for databases?”, with Fatma Özcan (moderator), Wenjie Zhang, Aditya Parameswaran and Bolin Ding.</dd>
   <dt>April 2026</dt><dd><strong>Dagstuhl Seminar 26161</strong>, “Managing Vector Data for RAG”. Invited participant and technical lead; led the <em>Agentic Systems</em> cross-topic session and delivered a Gong Show talk.</dd>
   <dt>2022 to 2024</dt><dd><strong>General Co-Chair</strong>, International Workshop on Data Systems Meet Data Science (DSDS).</dd>
@@ -27,7 +27,6 @@ heading: "Service and leadership"
 - KDD 2021
 
 <!-- TODO: confirm the ICDE, EDBT, ISWC and WWW years from 2024 to 2027 and add any missing PC memberships; the CV lists SIGMOD 2023 as "Associate Editor" whereas the previous site said "Meta-reviewer". -->
-<!-- NOTE: SIGMOD 2026/2027, PVLDB through 2027 and the VLDB 2027 Demonstration Chair role were supplied directly by Essam and are newer than cv_mansour_servicenow.tex — update the CV to match. -->
 
 ## Journals and proposals
 
