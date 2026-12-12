@@ -36,7 +36,7 @@
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/site.css?v=2026-09d">
+  <link rel="stylesheet" href="/css/site.css?v=2026-12a">
   <link rel="preload" href="/css/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.className += ' js';</script>
   {%- if page.home %}
@@ -67,7 +67,7 @@
   <div class="band">
     <div class="wrap">
       <header class="site-header bar">
-        <a class="brand" href="/">Essam Mansour</a>
+        {%- if page.home %}<h1 class="brand"><a href="/">Essam Mansour</a></h1>{% else %}<a class="brand" href="/">Essam Mansour</a>{% endif %}
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
         <nav id="site-nav" class="site-nav" aria-label="Main">
           {%- assign nav = "research|Research,systems|Systems,publications|Publications,team|Team,service|Service,news|News,cv|CV,contact|Contact" | split: "," -%}

@@ -67,6 +67,8 @@ main > h2:first-child { margin-top: 0; }
 .band { background: var(--band); }
 .bar { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1rem 0 .85rem; border-bottom: 1px solid var(--band-rule); }
 .brand { font-weight: 700; font-size: 1.2rem; text-decoration: none; white-space: nowrap; }
+h1.brand { margin: 0; font-size: 1.4rem; line-height: 1.2; letter-spacing: -.01em; }
+h1.brand a { text-decoration: none; }
 .site-nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: 1rem; }
 .site-nav a { text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
 .site-nav a[aria-current="page"] { border-bottom-color: var(--accent); }
@@ -78,10 +80,11 @@ main > h2:first-child { margin-top: 0; }
 .page-head .meta { margin: .6rem 0 0; color: var(--sub); font-size: 1rem; }
 
 /* home hero: text left, portrait vertically centred on the right, fading into the band */
-.hero { display: flex; align-items: center; justify-content: space-between; gap: 3rem; padding: 1.75rem 0 1.2rem; }
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 3rem; padding: 1.4rem 0 1.2rem; }
 .hero-text { max-width: 38rem; }
 .hero h1 { font-size: 2.6rem; margin: 0 0 .4rem; }
-.hero .affil { margin: 0; color: var(--sub); font-size: 1.05rem; line-height: 1.5; }
+.hero .affil { margin: 0; color: var(--ink); font-size: 1.12rem; font-weight: 600; line-height: 1.45; }
+.hero .dept { margin: .1rem 0 0; color: var(--sub); font-size: 1rem; line-height: 1.45; }
 .hero .statement { margin: .75rem 0 0; font-size: 1.2rem; line-height: 1.5; }
 .hero .roles { list-style: none; margin: .75rem 0 0; padding: 0; font-size: 1rem; line-height: 1.55; }
 .hero .roles strong { color: var(--accent); }
@@ -160,6 +163,11 @@ main > h2:first-child { margin-top: 0; }
   .hero { flex-direction: column-reverse; align-items: flex-start; gap: 1rem; padding: 1.25rem 0 1.1rem; }
   .hero h1 { font-size: 2.2rem; }
   .hero .statement { font-size: 1.15rem; }
+  .hero .affil { font-size: 1.02rem; }
+  .hero .dept { font-size: .95rem; }
+  .hero .dept-word { display: none; }
+  .hero .affil .sep { display: none; }
+  .hero .affil .lab { display: block; }
   .hero-photo { width: 7.5rem; }
   .rows > li, .rows.three > li, .rows.people > li, .rows.alumni > li,
   .kv, .timeline li, .pubs li { grid-template-columns: 1fr; }
