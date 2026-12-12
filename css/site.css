@@ -1,7 +1,9 @@
 /* emansour.com — simple academic theme, September 2026.
-   White page, one blue-grey band (the colour of the portrait background) for the header,
-   one typeface (Source Serif 4, self-hosted), thin rules instead of boxes.
-   Maroon is used for current-page and hover states and for role words only. */
+   White page and white header, closed by a thin rule; on the home page a soft blue-grey glow
+   sits behind the portrait. One typeface (Source Serif 4, self-hosted), thin rules instead of boxes.
+   The portrait (rounded corners, soft shadow) is the one framed element on the site.
+   Maroon is used for current-page and hover states, role words and the short accent line only.
+   December 2026 revision. */
 
 @font-face {
   font-family: "Source Serif 4";
@@ -17,8 +19,9 @@
 :root {
   color-scheme: light;
   --paper: #ffffff;
-  --band: #e3e7f0;          /* matches the portrait background exactly */
-  --band-rule: #c9cfdb;
+  --band: #ffffff;          /* header background */
+  --band-rule: #e6e8ee;
+  --glow: #e9edf5;          /* soft blue-grey glow behind the home portrait */
   --ink: #1a1d26;
   --sub: #4a5064;
   --rule: #e1e4ea;
@@ -64,7 +67,8 @@ abbr[title] { text-decoration: none; }
 main > h2:first-child { margin-top: 0; }
 
 /* ---- band: header, home hero, page heading ---- */
-.band { background: var(--band); }
+.band { background: var(--band); border-bottom: 1px solid var(--rule); }
+.home .band { background: radial-gradient(38rem 24rem at 82% 62%, var(--glow) 0%, rgba(233,237,245,.55) 38%, rgba(255,255,255,0) 72%), var(--band); }
 .bar { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1rem 0 .85rem; border-bottom: 1px solid var(--band-rule); }
 .brand { font-weight: 700; font-size: 1.2rem; text-decoration: none; white-space: nowrap; }
 h1.brand { margin: 0; font-size: 1.4rem; line-height: 1.2; letter-spacing: -.01em; }
@@ -80,7 +84,7 @@ h1.brand a { text-decoration: none; }
 .page-head .meta { margin: .6rem 0 0; color: var(--sub); font-size: 1rem; }
 
 /* home hero: text left, portrait vertically centred on the right, fading into the band */
-.hero { display: flex; align-items: center; justify-content: space-between; gap: 3rem; padding: 1.4rem 0 1.2rem; }
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 3rem; padding: 1.9rem 0 2.2rem; }
 .hero-text { max-width: 38rem; }
 .hero h1 { font-size: 2.6rem; margin: 0 0 .4rem; }
 .hero .affil { margin: 0; color: var(--ink); font-size: 1.12rem; font-weight: 600; line-height: 1.45; }
@@ -90,9 +94,9 @@ h1.brand a { text-decoration: none; }
 .hero .roles strong { color: var(--accent); }
 .hero .links { list-style: none; margin: .8rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; font-size: 1rem; }
 .hero .links .cv { font-weight: 600; }
-.hero-photo { width: 12.5rem; flex-shrink: 0; display: block;
-  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
-          mask-image: linear-gradient(to bottom, #000 78%, transparent 100%); }
+.hero-photo { width: 12.5rem; flex-shrink: 0; display: block; border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(26,29,38,.06), 0 12px 32px -8px rgba(26,29,38,.22); }
+.hero .affil::before { content: ""; display: block; width: 2.5rem; height: 3px; border-radius: 2px; background: var(--accent); margin-bottom: .9rem; }
 
 /* ---- lists made of thin rules (the core pattern of every page) ---- */
 .rows { list-style: none; margin: 0 0 1rem; padding: 0; border-top: 1px solid var(--rule); }
@@ -160,7 +164,7 @@ h1.brand a { text-decoration: none; }
   h1 { font-size: 2.2rem; }
   .page-head { padding: 1.4rem 0 1.4rem; }
   #main { padding-top: 2rem; }
-  .hero { flex-direction: column-reverse; align-items: flex-start; gap: 1rem; padding: 1.25rem 0 1.1rem; }
+  .hero { flex-direction: column-reverse; align-items: flex-start; gap: 1rem; padding: 1.3rem 0 1.6rem; }
   .hero h1 { font-size: 2.2rem; }
   .hero .statement { font-size: 1.15rem; }
   .hero .affil { font-size: 1.02rem; }
@@ -168,7 +172,8 @@ h1.brand a { text-decoration: none; }
   .hero .dept-word { display: none; }
   .hero .affil .sep { display: none; }
   .hero .affil .lab { display: block; }
-  .hero-photo { width: 7.5rem; }
+  .hero-photo { width: 8rem; border-radius: 12px; }
+  .home .band { background: radial-gradient(22rem 16rem at 25% 28%, var(--glow) 0%, rgba(233,237,245,.5) 40%, rgba(255,255,255,0) 75%), var(--band); }
   .rows > li, .rows.three > li, .rows.people > li, .rows.alumni > li,
   .kv, .timeline li, .pubs li { grid-template-columns: 1fr; }
   .rows .r { text-align: left; margin-top: .2rem; }
