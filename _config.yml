@@ -18,8 +18,6 @@ exclude:
   - README.md
   - _source
   - css/theme
-  - blog/atom.xml
-  - sitemap.xml
   - Gemfile
   - Gemfile.lock
   - node_modules

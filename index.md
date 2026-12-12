@@ -2,7 +2,7 @@
 layout: default
 home: true
 title: "Essam Mansour: data systems for AI agents"
-description: "Essam Mansour, Tenured Associate Professor at Concordia University and Head of the CoDS Lab. General Co-Chair of IEEE ICDE 2026. Builds data systems that let AI agents work on an organization's data safely, correctly, and at low cost."
+description: "Essam Mansour, Tenured Associate Professor at Concordia University and Head of the CoDS Lab. Demonstration PC Co-Chair of VLDB 2027. Builds data systems that let AI agents work on an organization's data safely, correctly, and at low cost."
 ---
 
 <ul class="recently" aria-label="Recently">

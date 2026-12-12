@@ -1,14 +1,13 @@
 # Newest first. One entry per accepted paper, invited talk, student milestone and grant,
 # added the week it happens. precision: day | month | year controls how the date is shown.
 # home: false keeps an item off the home page (Recently and News) but on the News page.
-# Dates below come from the CV and arXiv identifiers; refine day/month where marked TODO.
+# Dates below come from the CV, arXiv identifiers and Essam's own confirmations.
 
-- date: 2026-11-01
-  precision: year
+- date: 2026-10-27
+  precision: month
   title: "Agent Normal Form accepted at CIDR 2027"
   body: "“Agent Normal Form: A Semantic Substrate for Agent Data” gives agent data what normal forms gave relational data. CIDR 2027, Amsterdam, January 2027."
   link: /publications/
-  # TODO: set the month of acceptance and change precision to month.
 
 - date: 2026-10-04
   precision: month
@@ -16,24 +15,29 @@
   body: "Invited participant in the Dagstuhl Seminar on LLMs and knowledge graphs (Schloss Dagstuhl, Germany, October 4–9, 2026). Led the Knowledge Infrastructure for Agent Ecosystems group and co-authored the seminar report."
   link: https://www.dagstuhl.de/26411
 
+- date: 2026-10-01
+  precision: month
+  title: "Demonstration PC Co-Chair of VLDB 2027"
+  body: "Essam Mansour will serve as Demonstration PC Co-Chair of VLDB 2027."
+  link: /service/
+
 - date: 2026-09-19
   precision: month
   title: "MAFBench accepted at SIGMOD 2027"
   body: "“Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance”: a controlled study of nine multi-agent LLM frameworks at fixed LLM and task, yielding an architectural taxonomy over five dimensions and six evidence-based design principles."
   link: https://arxiv.org/abs/2602.03128
 
-- date: 2026-09-19
-  precision: month
-  title: "Demonstration PC Co-Chair of VLDB 2027"
-  body: "Essam Mansour will serve as Demonstration PC Co-Chair of VLDB 2027."
-  link: /service/
-  # TODO: set the month the appointment was announced if it was earlier than September 2026.
-
 - date: 2026-09-01
   precision: month
   title: "Three PhD students and one MSc student join CoDS"
   home: false   # shown on the News page only
   body: "Yomna Elsayed, Loubna Guelmani and Qizhi Wang (PhD) and Farbod Aminnezhad (MSc) start in September 2026, working on agent security, governed memory, validation of agent-generated code, and action contracts."
+  link: /team/
+
+- date: 2026-08-01
+  precision: month
+  title: "Saeed Fathollahzadeh completes his PhD"
+  body: "Saeed (co-supervised with Matthias Boehm) defended in August 2026 and is now a postdoctoral scholar at the University of Waterloo."
   link: /team/
 
 - date: 2026-06-01
@@ -66,19 +70,17 @@
   body: "Invited participant and technical lead; led the Agentic Systems cross-topic session."
   link: /service/
 
+- date: 2026-03-01
+  precision: month
+  title: "Reham Omar completes her PhD"
+  body: "Reham defended in March 2026. Her thesis was graded Outstanding."
+  link: /team/
+
 - date: 2026-01-01
   precision: year
   title: "Chatty-KG at SIGMOD 2026 and KG-WISE at ICDE 2026"
   body: "Conversational question answering over knowledge graphs, and LLM-guided query-aware GNN inference."
   link: /systems/
-  # TODO: add exact months for Chatty-KG (SIGMOD 2026) and KG-WISE (ICDE 2026).
-
-- date: 2026-01-01
-  precision: year
-  title: "Saeed Fathollahzadeh and Reham Omar complete their PhDs"
-  body: "Reham's thesis was graded Outstanding. Saeed (co-supervised with Matthias Boehm) defended in August 2026 and is now a postdoctoral scholar at the University of Waterloo."
-  link: /team/
-  # TODO: add months of the two defences.
 
 - date: 2025-09-01
   precision: month
