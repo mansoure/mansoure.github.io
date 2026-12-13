@@ -13,7 +13,7 @@ phd:
   - { name: Waleed Afandi, role: PhD, topic: "Graph foundation models for agents (co-supervised with Ashraf Aboulnaga)", until: "to 2027", work: "KG-WISE, KGNet" }
   - { name: Yomna Elsayed, role: PhD, topic: "Security of agentic systems (co-supervised with Amr Youssef)", until: "2026 to 2030", work: "" }
   - { name: Loubna Guelmani, role: PhD, topic: "Long-term agent memory and agent harnesses", until: "2026 to 2030", work: "" }
-  - { name: Qizhi Wang, role: PhD, topic: "Agent harnesses for database engines: sustainable and trustworthy specialization of engines and enterprise data workflows", until: "2026 to 2030", work: "Intarsia (lead)" }
+  - { name: Qizhi Wang, role: PhD, topic: "Agent harnesses for database engines: sustainable and trustworthy specialization of engines and enterprise data workflows", until: "2026 to 2030", work: "" }
 
 msc:
   - { name: Farbod Aminnezhad, role: MSc, topic: "Action contracts and governed mediation for agents", until: "2026 to 2028", work: "" }

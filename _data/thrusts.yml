@@ -9,11 +9,11 @@
   systems: "MemState, Agent Normal Form, Chatty-KG, KG-WISE, KGLiDS, RAGvis"
 - id: harnesses
   title: Agent harnesses for database engines
-  text: "General-purpose database engines are built for average workloads, and tuning an engine for each enterprise by hand does not scale. Coding agents can now rewrite queries, add rules and write operators. Our harnesses let agents customize data execution for each enterprise, with every change verified against the data, not by LLM self-judgment, and its cost bounded. CatDB and ReSequel verify LLM-generated pipelines and rewrites; SOLEX turns rewrites found by LLMs into verified rules; Intarsia builds query engines with coding agents from tested building blocks. With Matthias Boehm (TU Berlin)."
+  text: "General-purpose database engines are built for average workloads, and tuning an engine for each enterprise by hand does not scale. Coding agents can now rewrite queries, add rules and write operators. Our harnesses let agents customize data execution for each enterprise, with every change verified against the data, not by LLM self-judgment, and its cost bounded. CatDB and ReSequel verify LLM-generated pipelines and query rewrites. With Matthias Boehm (TU Berlin), our ongoing work turns query rewrites found by LLMs into verified rules, and lets coding agents build query engines from tested components."
   short: "Coding agents that customize database engines for each enterprise, with every change verified and its cost bounded."
   people:
-    - { name: "Qizhi Wang", role: "PhD, lead on Intarsia" }
-  systems: "CatDB, ReSequel, SOLEX, Intarsia"
+    - { name: "Qizhi Wang", role: "PhD" }
+  systems: "CatDB, ReSequel"
 - id: security
   title: Security and safety of agentic systems
   text: "Shared knowledge and agent actions create two kinds of risk. Security concerns attackers: memory poisoning and prompt injection can turn agents against the data they serve. We build on our threat hunting in provenance graphs to detect a compromised agent and trace what it changed. Safety concerns harm without an attacker, such as an agent that runs a destructive command or exposes private data. Action contracts mediate what an agent may read, write and promote, and testing and verification catch failures before they reach the data."
