@@ -25,8 +25,8 @@ The active research platform is **GEMS** (Governed Enterprise Metadata for Agent
 <ul>
 <li><strong>National Research Council Canada (2025 to 2028).</strong> Secure knowledge sharing and agentic threat detection for the digitized construction industry.</li>
 <li><strong>Google (2024 to 2025).</strong> RAG-based systems using knowledge graphs and Gemini to automate exploratory data analysis. Outcome: RAGvis (EMNLP 2025), released in Google's GitHub organization.</li>
+<li><strong>IBM Research (2020 to 2024).</strong> Multi-agent AI systems for conversational question answering and enterprise data science assistance, with Ibrahim Abdelaziz and Kavitha Srinivas. Outcome: KGpip (VLDB 2022).</li>
 <li><strong>National Bank of Canada (2023 to 2024)</strong> and <strong>RBC Borealis AI (2022 to 2023).</strong> LLM-based risk assessment over project data logs, and a linked data science platform for feature discovery and automated data preparation. MITACS partnerships with these two and with Qohash ran from 2022 to 2024.</li>
-<li><strong>IBM Research (2020 to 2023).</strong> Multi-agent AI systems for conversational question answering and enterprise data science assistance, with Ibrahim Abdelaziz and Kavitha Srinivas. Outcome: KGpip (VLDB 2022).</li>
 <li><strong>MIT CSAIL (2013 to 2018).</strong> Technical lead on three joint projects with QCRI: E-Store, Data Civilizer and Solid.</li>
 </ul>
 
