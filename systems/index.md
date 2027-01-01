@@ -1,8 +1,8 @@
 ---
 title: Systems and Benchmarks
-description: "Open-source systems and benchmarks from the CoDS Lab: MAFBench, MemState, Chatty-KG, ReSequel, OCR-APT, RAGvis, CatDB, Chatty-Gen, and the foundational KGLiDS, KGNet, KGQAn and KGpip."
+description: "Open-source systems and benchmarks from the CoDS Lab, with papers and code: MAFBench, MemState, Chatty-KG, ReSequel, CatDB, RAGvis, KGLiDS and more."
 heading: "Systems and benchmarks"
-lede: "The CoDS-GCS GitHub organization open-sources more than 30 repositories, each with reproducible benchmarks, documentation and a peer-reviewed paper."
+lede: "The CoDS-GCS organization on GitHub has more than 30 repositories. Every system below comes with its paper and its open-source code."
 ---
 
 
@@ -20,7 +20,7 @@ lede: "The CoDS-GCS GitHub organization open-sources more than 30 repositories, 
 {%- endif %}{% endfor %}
 </ul>
 
-<h2 id="foundational">Foundational systems</h2>
+<h2 id="foundational">Foundational systems and knowledge graph learning</h2>
 
 <ul class="rows three">
 {%- for s in site.data.systems %}{% if s.group == 'foundational' %}
