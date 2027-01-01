@@ -187,3 +187,5 @@ h1.brand a { text-decoration: none; }
   .band { background: none; }
   body { font-size: 11pt; }
 }
+
+#stats { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
