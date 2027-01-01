@@ -1,9 +1,8 @@
 /* emansour.com — simple academic theme, September 2026.
-   White page and white header, closed by a thin rule; on the home page a soft blue-grey glow
-   sits behind the portrait. One typeface (Source Serif 4, self-hosted), thin rules instead of boxes.
+   White page with an off-white header on every page, closed by a thin rule. One typeface (Source Serif 4, self-hosted), thin rules instead of boxes.
    The portrait (rounded corners, soft shadow) is the one framed element on the site.
    Maroon is used for current-page and hover states, role words and the short accent line only.
-   December 2026 revision. */
+   January 2027 revision. */
 
 @font-face {
   font-family: "Source Serif 4";
@@ -19,9 +18,8 @@
 :root {
   color-scheme: light;
   --paper: #ffffff;
-  --band: #ffffff;          /* header background */
-  --band-rule: #e6e8ee;
-  --glow: #e9edf5;          /* soft blue-grey glow behind the home portrait */
+  --band: #f4f5f8;          /* header background, off-white */
+  --band-rule: #dcdfe7;
   --ink: #1a1d26;
   --sub: #4a5064;
   --rule: #e1e4ea;
@@ -67,8 +65,7 @@ abbr[title] { text-decoration: none; }
 main > h2:first-child { margin-top: 0; }
 
 /* ---- band: header, home hero, page heading ---- */
-.band { background: var(--band); border-bottom: 1px solid var(--rule); }
-.home .band { background: radial-gradient(38rem 24rem at 82% 62%, var(--glow) 0%, rgba(233,237,245,.55) 38%, rgba(255,255,255,0) 72%), var(--band); }
+.band { background: var(--band); border-bottom: 1px solid var(--band-rule); }
 .bar { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1rem 0 .85rem; border-bottom: 1px solid var(--band-rule); }
 .brand { font-weight: 700; font-size: 1.2rem; text-decoration: none; white-space: nowrap; }
 h1.brand { margin: 0; font-size: 1.4rem; line-height: 1.2; letter-spacing: -.01em; }
@@ -173,7 +170,6 @@ h1.brand a { text-decoration: none; }
   .hero .affil .sep { display: none; }
   .hero .affil .lab { display: block; }
   .hero-photo { width: 8rem; border-radius: 12px; }
-  .home .band { background: radial-gradient(22rem 16rem at 25% 28%, var(--glow) 0%, rgba(233,237,245,.5) 40%, rgba(255,255,255,0) 75%), var(--band); }
   .rows > li, .rows.three > li, .rows.people > li, .rows.alumni > li,
   .kv, .timeline li, .pubs li { grid-template-columns: 1fr; }
   .rows .r { text-align: left; margin-top: .2rem; }
