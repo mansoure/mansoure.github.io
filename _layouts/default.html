@@ -36,7 +36,7 @@
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/site.css?v=2026-12b">
+  <link rel="stylesheet" href="/css/site.css?v=2027-01a">
   <link rel="preload" href="/css/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.className += ' js';</script>
   {%- if page.home %}
@@ -48,9 +48,11 @@
     "url": "https://emansour.com/",
     "image": "https://emansour.com/images/essam-2026-studio.jpg",
     "jobTitle": "Associate Professor",
+    "affiliation": { "@type": "ResearchOrganization", "name": "Concordia Data Systems (CoDS) Lab", "url": "https://codslab.ca/" },
     "worksFor": { "@type": "CollegeOrUniversity", "name": "Concordia University" },
     "description": "Builds data systems that let AI agents work on an organization's data safely, correctly, and at low cost.",
     "sameAs": [
+      "https://orcid.org/0000-0001-6851-6351",
       "https://scholar.google.com/citations?user=dqgckDgAAAAJ",
       "https://dblp.org/pid/m/EssamMansour.html",
       "https://github.com/CoDS-GCS",
@@ -81,7 +83,7 @@
       {%- if page.home %}
       {% include hero.html %}
       {%- elsif heading %}
-      <div class="page-head">
+      <div class="page-head" role="region" aria-label="Page title">
         <h1>{{ heading }}</h1>
         {%- if page.layout == 'post' %}<p class="meta">{{ page.date | date: "%B %-d, %Y" }}</p>{% endif %}
         {%- if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
@@ -97,7 +99,7 @@
   <footer class="site-footer wrap">
     <div class="inner">
       <p>Essam Mansour · Tenured Associate Professor, Department of Computer Science and Software Engineering,
-        <a href="https://www.concordia.ca/">Concordia University</a>, Montreal · Head of the <a href="https://cods-gcs.github.io">CoDS Lab</a></p>
+        <a href="https://www.concordia.ca/">Concordia University</a>, Montreal · Head of the <a href="https://codslab.ca">CoDS Lab</a></p>
       <p class="links">
         <a href="/cv/mansour-cv.pdf">CV (PDF)</a>
         <a href="https://scholar.google.com/citations?user=dqgckDgAAAAJ">Google Scholar</a>
@@ -105,7 +107,7 @@
         <a href="https://github.com/CoDS-GCS">GitHub</a>
         <a href="https://www.linkedin.com/in/emansour">LinkedIn</a>
       </p>
-      <p>Last updated {{ site.time | date: "%B %Y" }}.</p>
+      <p>Last updated {{ site.time | date: "%B %Y" }}.{% if site.google_analytics %} We count visits with Google Analytics, which uses cookies. <button type="button" id="stats">Turn off</button>{% endif %}</p>
     </div>
   </footer>
   <script>
@@ -118,5 +120,6 @@
       });
     })();
   </script>
+{% if site.google_analytics %}{% include analytics.html %}{% endif %}
 </body>
 </html>
