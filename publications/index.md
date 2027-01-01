@@ -1,6 +1,6 @@
 ---
 title: Publications
-description: "Selected publications by Essam Mansour, grouped by theme: agentic AI, memory and safety; LLM and knowledge graph systems; data systems foundations. Papers at SIGMOD, VLDB, ICDE, EMNLP, EACL and CCS."
+description: "Selected publications by Essam Mansour on AI agents, knowledge graphs and data systems, at SIGMOD, VLDB, ICDE, EMNLP, EACL and CCS."
 heading: "Publications"
 lede: "More than 50 papers in top-tier venues. Students supervised by or working closely with me are marked with an asterisk (*)."
 ---

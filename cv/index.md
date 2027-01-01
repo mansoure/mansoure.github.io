@@ -1,6 +1,6 @@
 ---
 title: CV
-description: "Curriculum vitae of Essam Mansour, Tenured Associate Professor at Concordia University and Head of the CoDS Lab: positions, education, funding and leadership. Downloadable PDF."
+description: "Curriculum vitae of Essam Mansour, Associate Professor at Concordia University and Head of the CoDS Lab, with a PDF version."
 redirect_from:
   - /about/
 heading: "Curriculum vitae"

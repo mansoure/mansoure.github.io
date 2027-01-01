@@ -80,7 +80,7 @@ Work from before the move to knowledge graphs and agentic AI: elastic OLTP, fede
 
 ## Technical Reports 
 
-- Ibrahim Abdelaziz, Essam Mansour, Mourad Ouzzani, Ashraf Aboulnaga, Panos Kalnis. [Query Optimizations over Decentralized RDF Graphs](/publications/paper/LusailTReport.pdf). Technical Report, 2017.
+- Ibrahim Abdelaziz, Essam Mansour, Mourad Ouzzani, Ashraf Aboulnaga, Panos Kalnis. Query Optimizations over Decentralized RDF Graphs. Technical Report, 2017.
 
 - Majed Sahli, Essam Mansour, Panos Kalnis: [A Query Language for Large String Processing](/publications/paper/StarQL-TR-201744.pdf). Technical Report, 2017.
 

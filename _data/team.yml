@@ -1,55 +1,60 @@
 # Source: CV "Talent Development" section. `work` lists the systems and papers each person
 # authored with Essam Mansour, taken from the CV publication list — not inferred.
 
-postdoc:
-  - name: Dr. Abdelghny Orogat
-    role: Postdoctoral researcher
-    topic: "Agentic AI in enterprise systems and governed agent memory"
-    until: "2025 to present"
-    work: "MAFBench, MemState, Chatty-KG"
-
 phd:
-  - { name: Ahmed Aly, role: PhD, topic: "Graph learning and LLMs for threat intelligence and agent security (co-supervised with Amr Youssef)", until: "to 2027", work: "OCR-APT, MEGR-APT" }
-  - { name: Waleed Afandi, role: PhD, topic: "Graph foundation models for agents (co-supervised with Ashraf Aboulnaga)", until: "to 2027", work: "KG-WISE, KGNet" }
-  - { name: Yomna Elsayed, role: PhD, topic: "Security of agentic systems (co-supervised with Amr Youssef)", until: "2026 to 2030", work: "" }
-  - { name: Loubna Guelmani, role: PhD, topic: "Long-term agent memory and agent harnesses", until: "2026 to 2030", work: "" }
-  - { name: Qizhi Wang, role: PhD, topic: "Agent harnesses for database engines: sustainable and trustworthy specialization of engines and enterprise data workflows", until: "2026 to 2030", work: "" }
+  - { name: Ahmed Aly, linkedin: "https://www.linkedin.com/in/ahmed-amer-aly/", role: PhD, topic: "Graph learning and LLMs for threat intelligence and agent security (co-supervised with Amr Youssef)", until: "to 2027", work: "OCR-APT, MEGR-APT" }
+  - { name: Waleed Afandi, linkedin: "https://www.linkedin.com/in/waleed-afandi-655926177/", role: PhD, topic: "Graph foundation models for agents (co-supervised with Ashraf Aboulnaga)", until: "to 2027", work: "KG-WISE, KGNet" }
+  - { name: Loubna Guelmani, linkedin: "https://www.linkedin.com/in/loubna-guelmani-195ba5204/", role: PhD, topic: "Long-term agent memory and agent harnesses", until: "2026 to 2030", work: "" }
+  - { name: Qizhi Wang, linkedin: "https://www.linkedin.com/in/cheesewong/", role: PhD, topic: "Agent harnesses for database engines: sustainable and trustworthy specialization of engines and enterprise data workflows", until: "2026 to 2030", work: "" }
 
 msc:
-  - { name: Farbod Aminnezhad, role: MSc, topic: "Action contracts and governed mediation for agents", until: "2026 to 2028", work: "" }
-  - { name: Ruochen Qiao, role: MSc, topic: "Testing and verification of agentic systems", until: "incoming", work: "" }
+  - { name: Farbod Aminnezhad, linkedin: "https://www.linkedin.com/in/farbod-aminnezhad-3a3315355/", role: MSc, topic: "Action contracts and governed mediation for agents", until: "2026 to 2028", work: "" }
+  - { name: Ruochen Qiao, linkedin: "https://www.linkedin.com/in/qiaorch/", role: MSc, topic: "Testing and verification of agentic systems", until: "incoming", work: "" }
 
 undergrad:
-  - { name: Ana Rostam, role: Undergraduate, topic: "Agentic workflow automation (co-supervised with Dr. Abdelghny Orogat)", until: "", work: "MAFBench" }
+  - { name: Ana Rostam, linkedin: "https://www.linkedin.com/in/ana-rostam-372754328/", role: Undergraduate, topic: "Agentic workflow automation (co-supervised with Abdelghny Orogat)", until: "", work: "MAFBench" }
+
+# Former postdoctoral researchers.
+postdoc_alumni:
+  - name: Abdelghny Orogat
+    years: "2025–2026"
+    where: ""
+    work: "MAFBench (SIGMOD 2027), Chatty-KG (SIGMOD 2026), MemState"
+    linkedin: "https://www.linkedin.com/in/abdelghny-orogat-25311415b/"
 
 # Graduated. `where` = current position per the CV. Leave blank rather than guess.
 phd_alumni:
   - name: Hussein Abdallah
+    linkedin: "https://www.linkedin.com/in/hussein-abdallah-ca/"
     year: "2025"
     honour: "thesis graded Outstanding"
     where: "Postdoctoral Fellow, Mila–McGill"
     work: "KGNet (ICDE 2023), KGTOSA (ICDE 2024), KG-WISE (ICDE 2026), LLM–GNN open-world QA (EACL 2026)"
   - name: Mossad Helali
+    linkedin: "https://www.linkedin.com/in/mossadhelali/"
     year: "2025"
     honour: "thesis graded Excellent"
     where: "AI Applied Scientist, Verily (Alphabet)"
     work: "KGLiDS (ICDE 2024), RAGvis (EMNLP 2025), scalable AutoML with IBM Research (VLDB 2022)"
   - name: Saeed Fathollahzadeh
+    linkedin: "https://www.linkedin.com/in/saeed-fathollahzadeh-2760816b/"
     year: "2026"
     honour: "co-supervised with Matthias Boehm"
     where: "Postdoctoral Scholar, Data Intelligence Lab, University of Waterloo"
     work: "CatDB (VLDB 2025), ReSequel (VLDB 2026)"
   - name: Reham Omar
+    linkedin: "https://www.linkedin.com/in/reham93/"
     year: "2026"
     honour: "thesis graded Outstanding"
     where: ""   # TODO: placement unconfirmed — left blank on purpose (see rebuild brief).
     work: "KGQAn (SIGMOD 2023), Chatty-Gen (SIGMOD 2025), Chatty-KG (SIGMOD 2026)"
 
 msc_alumni:
-  - { name: Omijkumar Mangukiya, degree: MSc, year: "2025", where: "Software Engineer, AI/Data, IBM Canada Software Lab, Toronto", work: "Chatty-Gen, Chatty-KG" }
-  - { name: Niki Monjazeb, degree: MSc, year: "2024", where: "Data Scientist, Desjardins", work: "KGLiDS" }
-  - { name: Shubham Vashisth, degree: MSc, year: "2023", where: "PhD student, McGill", work: "KGLiDS" }
-  - { name: Ishika Dhall, degree: MSc, year: "2023", where: "Senior AI Scientist, National Bank of Canada", work: "KGQAn" }
-  - { name: Ahmed Helal, degree: MSc, year: "2021", where: "Software Engineer, Snowflake", work: "KGLiDS, KGLac demo (VLDB 2021)" }
+  - { name: Omij Mangukiya, linkedin: "https://www.linkedin.com/in/omij-mangukiya/", degree: MSc, year: "2025", where: "Software Engineer, AI/Data, IBM Canada Software Lab, Toronto", work: "Chatty-Gen, Chatty-KG" }
+  - { name: Niki Monjazeb, linkedin: "https://www.linkedin.com/in/nikimonjazeb/", degree: MSc, year: "2024", where: "Data Scientist, Desjardins", work: "KGLiDS" }
+  - { name: Shubham Vashisth, linkedin: "https://www.linkedin.com/in/shubham-vashisth-07/", degree: MSc, year: "2023", where: "PhD student, McGill", work: "KGLiDS" }
+  - { name: Ishika Dhall, linkedin: "https://www.linkedin.com/in/ishikad/", degree: MSc, year: "2023", where: "Senior AI Scientist, National Bank of Canada", work: "KGQAn" }
+  - { name: Farbod Farhour, linkedin: "https://www.linkedin.com/in/farhour/", degree: MSc, year: "2022", where: "Senior Software Engineer, Security Compass", work: "Chatbots for code repositories" }
+  - { name: Ahmed Helal, linkedin: "https://www.linkedin.com/in/ahmed-helal/", degree: MSc, year: "2021", where: "Software Engineer, Snowflake", work: "KGLiDS, KGLac demo (VLDB 2021)" }
   - { name: Philippe Carrier, degree: Undergraduate, year: "2023", where: "Software Engineer, Amazon", work: "KGLiDS" }
-  - { name: Yasaman Sabbagh, degree: Undergraduate, year: "2022", where: "PhD student, McGill", work: "" }
+  - { name: Yasaman Sabbagh, linkedin: "https://www.linkedin.com/in/yasaman-sabbagh/", degree: Undergraduate, year: "2022", where: "PhD student, McGill", work: "" }

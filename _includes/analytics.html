@@ -1,0 +1,22 @@
+
+<script>
+// Counts visits with Google Analytics, without ad features. The footer button turns it off in this browser.
+(function(){
+  var id='{{ site.google_analytics }}',key='stats',b=document.getElementById('stats'),off=false;
+  try{off=localStorage.getItem(key)==='no'}catch(e){}
+  function load(){
+    if(window.gtag)return;
+    var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+    gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});
+  }
+  function show(){b.textContent=off?'Turn on':'Turn off';window['ga-disable-'+id]=off}
+  show();if(!off)load();
+  b.onclick=function(){
+    off=!off;try{localStorage.setItem(key,off?'no':'yes')}catch(e){}
+    show();
+    if(!off)load();
+    else document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(n.indexOf('_ga')===0)document.cookie=n+'=;max-age=0;path=/;domain=.'+location.hostname});
+  };
+})();
+</script>

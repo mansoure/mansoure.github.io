@@ -78,18 +78,46 @@
   note: "Adopted by Google and Kaggle teams for production data science workflows."
   code: https://github.com/CoDS-GCS/kglids
   paper: https://ieeexplore.ieee.org/document/10597753
+- id: kg-wise
+  name: KG-WISE
+  group: foundational
+  venue: ICDE 2026
+  desc: "Query-aware inference of graph neural networks on large knowledge graphs, up to 28× faster than state-of-the-art systems."
+  code: https://github.com/CoDS-GCS/KG-WISE
+  paper: https://doi.org/10.1109/ICDE65706.2026.00128
+- id: glow
+  name: GLOW
+  group: foundational
+  venue: EACL 2026
+  desc: "Question answering over incomplete knowledge graphs, with LLMs and graph neural networks."
+  code: https://github.com/CoDS-GCS/GLOW
+  paper: https://aclanthology.org/2026.eacl-long.26/
+- id: megr-apt
+  name: MEGR-APT
+  group: foundational
+  venue: IEEE TIFS 2024
+  desc: "Hunts advanced persistent threats in provenance graphs with an order of magnitude less memory."
+  code: https://github.com/CoDS-GCS/MEGR-APT-code
+  paper: https://ieeexplore.ieee.org/document/10517754
+- id: kgtosa
+  name: KGTOSA
+  group: foundational
+  venue: ICDE 2024
+  desc: "Task-oriented training of graph neural networks on large knowledge graphs."
+  code: https://github.com/CoDS-GCS/KGTOSA
+  paper: https://ieeexplore.ieee.org/document/10597998
 - id: kgnet
   name: KGNet
   group: foundational
-  venue: ICDE 2024, ICDE 2026
-  desc: "GNN-enabled knowledge graph engine with task-oriented training and LLM-guided query-aware inference (KG-WISE)."
+  venue: ICDE 2023
+  desc: "Machine learning inside a graph database, with a SPARQL-like query language."
   code: https://github.com/CoDS-GCS/KGNET
-  paper: https://ieeexplore.ieee.org/document/10597998
+  paper: https://doi.org/10.1109/ICDE55515.2023.00225
 - id: kgqan
   name: KGQAn
   group: foundational
   venue: SIGMOD 2023
-  desc: "Universal question answering over knowledge graphs, and GNN-based scalable AutoML with IBM Research."
+  desc: "Question answering over any knowledge graph. It has two ACM SIGMOD reproducibility badges."
   code: https://github.com/CoDS-GCS/KGQAn
   paper: https://doi.org/10.1145/3588911
 - id: kgpip

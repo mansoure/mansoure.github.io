@@ -1,6 +1,6 @@
 ---
 title: Service and Leadership
-description: "Conference leadership, program committees, editorial roles, awards and invited talks by Essam Mansour, including General Co-Chair of IEEE ICDE 2026, Demonstration PC Co-Chair of VLDB 2027 and Editor of the ACM SIGMOD Blog."
+description: "Service by Essam Mansour: General Co-Chair of ICDE 2026, Demonstration PC Co-Chair of VLDB 2027, Editor of the ACM SIGMOD Blog, awards and talks."
 heading: "Service and leadership"
 ---
 

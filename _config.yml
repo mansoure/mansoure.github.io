@@ -4,8 +4,9 @@ baseurl: ""
 description: >-
   Essam Mansour, Tenured Associate Professor at Concordia University and Head of the CoDS Lab.
   He builds data systems that let AI agents work on an organization's data safely, correctly, and at low cost:
-  knowledge infrastructure, agent harnesses for database engines, and the security and safety of agentic systems.
+  knowledge infrastructure, agent harnesses for database engines, and the verification, safety and security of agentic systems.
 author: Essam Mansour
+google_analytics: G-0HC31KZJ08
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
 
