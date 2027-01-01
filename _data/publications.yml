@@ -8,7 +8,7 @@
       title: "Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance"
       venue: "Proceedings of the ACM on Management of Data (SIGMOD)"
       year: 2027
-      links: [ { l: arXiv, u: "https://arxiv.org/abs/2602.03128" }, { l: Code, u: "https://github.com/CoDS-GCS/MAFBench" } ]
+      links: [ { l: ACM, u: "https://dl.acm.org/doi/10.1145/3856318" }, { l: arXiv, u: "https://arxiv.org/abs/2602.03128" }, { l: Code, u: "https://github.com/CoDS-GCS/MAFBench" } ]
     - id: A2
       authors: "Abdelghny Orogat*, Essam Mansour"
       title: "Is Agent Memory a Database? Rethinking Data Foundations for Long-Term AI Agent Memory"
@@ -38,7 +38,7 @@
       title: "MEGR-APT: A Memory-Efficient APT Hunting System Based on Attack Representation Learning"
       venue: "IEEE Transactions on Information Forensics and Security (TIFS)"
       year: 2024
-      links: [ { l: IEEE, u: "https://ieeexplore.ieee.org/document/10517754" } ]
+      links: [ { l: IEEE, u: "https://ieeexplore.ieee.org/document/10517754" }, { l: Code, u: "https://github.com/CoDS-GCS/MEGR-APT-code" } ]
 
 - group: LLM and knowledge graph systems
   slug: llm-kg
@@ -54,23 +54,23 @@
       title: "Leveraging LLM-GNN Integration for Open-World Question Answering over Knowledge Graphs"
       venue: "19th Conference of the European Chapter of the ACL (EACL), 575–592"
       year: 2026
-      links: [ { l: arXiv, u: "https://arxiv.org/abs/2604.13979" } ]
+      links: [ { l: Paper, u: "https://aclanthology.org/2026.eacl-long.26/" }, { l: arXiv, u: "https://arxiv.org/abs/2604.13979" }, { l: Code, u: "https://github.com/CoDS-GCS/GLOW" } ]
     - id: L3
       authors: "Waleed Afandi*, Hussein Abdallah*, Ashraf Aboulnaga, Essam Mansour"
       title: "KG-WISE: An LLM-Guided Query-Aware Inference System for GNN Models on Large Knowledge Graphs"
       venue: "IEEE ICDE"
       year: 2026
-      links: [ { l: arXiv, u: "https://arxiv.org/abs/2603.04545" } ]
+      links: [ { l: IEEE, u: "https://doi.org/10.1109/ICDE65706.2026.00128" }, { l: arXiv, u: "https://arxiv.org/abs/2603.04545" }, { l: Code, u: "https://github.com/CoDS-GCS/KG-WISE" } ]
     - id: L4
       authors: "Mossad Helali*, Yutai Luo, Tae Jun Ham, Jim Plotts, Ashwin Chaugule, Jichuan Chang, Parthasarathy Ranganathan, Essam Mansour"
-      title: "Beyond Large Models: Reliable and Cost-Effective Exploratory Data Analysis via Knowledge-Grounded RAG"
+      title: "Reliable and Cost-Effective Exploratory Data Analysis via Graph-Guided RAG"
       venue: "EMNLP, main conference"
       year: 2025
       links: [ { l: Paper, u: "https://aclanthology.org/2025.emnlp-main.836.pdf" }, { l: Code, u: "https://github.com/google/ragvis" } ]
     - id: L5
       authors: "Saeed Fathollahzadeh*, Essam Mansour, Matthias Boehm"
       title: "CatDB: Data-catalog-guided, LLM-based Generation of Data-centric ML Pipelines"
-      venue: "PVLDB 18(4) (VLDB 2025)"
+      venue: "PVLDB 18(8), 2639–2652 (VLDB 2025)"
       year: 2025
       links: [ { l: Paper, u: "https://www.vldb.org/pvldb/vol18/p2639-fathollahzadeh.pdf" }, { l: Code, u: "https://github.com/CoDS-GCS/CatDB" } ]
     - id: L6
@@ -100,11 +100,11 @@
       title: "Task-Oriented GNNs Training on Large Knowledge Graphs for Accurate and Efficient Modeling"
       venue: "IEEE ICDE"
       year: 2024
-      links: [ { l: IEEE, u: "https://ieeexplore.ieee.org/document/10597998" }, { l: Code, u: "https://github.com/CoDS-GCS/KGNET" } ]
+      links: [ { l: IEEE, u: "https://ieeexplore.ieee.org/document/10597998" }, { l: Code, u: "https://github.com/CoDS-GCS/KGTOSA" } ]
     - id: D3
       authors: "Mossad Helali*, Essam Mansour, Ibrahim Abdelaziz, Julian Dolby, Kavitha Srinivas"
       title: "A Scalable AutoML Approach Based on Graph Neural Networks"
-      venue: "PVLDB 15(1), 2428–2436 (VLDB 2022)"
+      venue: "PVLDB 15(11), 2428–2436 (VLDB 2022)"
       year: 2022
       links: [ { l: arXiv, u: "https://arxiv.org/abs/2111.00083" }, { l: Code, u: "https://github.com/CoDS-GCS/kgpip-public" } ]
     - id: D4

@@ -3,6 +3,12 @@
 # home: false keeps an item off the home page (Recently and News) but on the News page.
 # Dates below come from the CV, arXiv identifiers and Essam's own confirmations.
 
+- date: 2026-12-15
+  precision: month
+  title: "MAFBench published at SIGMOD 2027"
+  body: "“Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance” is published in the Proceedings of the ACM on Management of Data. It compares nine multi-agent LLM frameworks with the same LLM and tasks, and gives six design principles."
+  link: https://dl.acm.org/doi/10.1145/3856318
+
 - date: 2026-10-27
   precision: month
   title: "Agent Normal Form accepted at CIDR 2027"
@@ -21,17 +27,11 @@
   body: "Essam Mansour will serve as Demonstration PC Co-Chair of VLDB 2027."
   link: /service/
 
-- date: 2026-09-19
-  precision: month
-  title: "MAFBench accepted at SIGMOD 2027"
-  body: "“Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance”: a controlled study of nine multi-agent LLM frameworks at fixed LLM and task, yielding an architectural taxonomy over five dimensions and six evidence-based design principles."
-  link: https://arxiv.org/abs/2602.03128
-
 - date: 2026-09-01
   precision: month
-  title: "Three PhD students and one MSc student join CoDS"
+  title: "Two PhD students and one MSc student join CoDS"
   home: false   # shown on the News page only
-  body: "Yomna Elsayed, Loubna Guelmani and Qizhi Wang (PhD) and Farbod Aminnezhad (MSc) start in September 2026, working on agent security, governed memory, validation of agent-generated code, and action contracts."
+  body: "Loubna Guelmani and Qizhi Wang (PhD) and Farbod Aminnezhad (MSc) start in September 2026. They work on agent memory, agent harnesses for database engines, and action contracts."
   link: /team/
 
 - date: 2026-08-01
