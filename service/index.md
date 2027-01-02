@@ -19,11 +19,11 @@ heading: "Service and leadership"
 ## Program committees
 
 - ACM SIGMOD: 2016, 2021, 2023 (associate editor), 2025 (demo committee), 2026, 2027
-- VLDB / PVLDB: 2017 to 2027 ([2025](http://vldb.org/pvldb/volumes/18/review-board), [2024](http://vldb.org/pvldb/volumes/17/review-board), [2023](http://vldb.org/pvldb/volumes/16/review-board), [2021](https://vldb.org/2021/), [2020](https://vldb2020.org/pvldb.html), [2019](http://vldb.org/2019/?review-board), [2018](http://vldb2018.lncc.br/review-board.html), [2017](http://www.vldb.org/2017/review_board.php))
-- IEEE ICDE: [2023](https://icde2023.ics.uci.edu/research-program-committee/), [2016](http://icde2016.fi/committees.php#tabular1)
+- VLDB / PVLDB: 2017 to 2027 ([2025](http://vldb.org/pvldb/volumes/18/review-board), [2024](http://vldb.org/pvldb/volumes/17/review-board), [2023](http://vldb.org/pvldb/volumes/16/review-board), [2021](https://vldb.org/2021/), [2020](https://vldb2020.org/pvldb.html), [2019](http://vldb.org/2019/?review-board), 2018, 2017)
+- IEEE ICDE: [2023](https://icde2023.ics.uci.edu/research-program-committee/), 2016
 - The Web Conference 2023
 - [EDBT 2023](http://edbticdt2023.cs.uoi.gr/?contents=EDBT_Committee.html)
-- ISWC: [2022](https://iswc2022.semanticweb.org/index.php/research-track-pc/), [2021](https://iswc2021.semanticweb.org/research-track-pc)
+- ISWC: [2022](https://iswc2022.semanticweb.org/index.php/research-track-pc/), 2021
 - KDD 2021
 
 <!-- TODO: confirm the ICDE, EDBT, ISWC and WWW years from 2024 to 2027 and add any missing PC memberships; the CV lists SIGMOD 2023 as "Associate Editor" whereas the previous site said "Meta-reviewer". -->
