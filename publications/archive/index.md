@@ -12,15 +12,15 @@ Work from before the move to knowledge graphs and agentic AI: elastic OLTP, fede
 
 ## Refereed Journal Papers
 
-- Rebecca Taft, Essam Mansour, Marco Serafini, Jennie Duggan, Aaron J. Elmore, Ashraf Aboulnaga, Andrew Pavlo, Michael Stonebraker: [E-Store: Fine-Grained Elastic Partitioning for Distributed Transaction Processing](http://dl.acm.org/citation.cfm?id=2735514&CFID=605881404&CFTOKEN=68506341). The Proceedings of the VLDB Endowment (PVLDB) 8(3), 2014. [PDF](/publications/paper/vldb15-estore-essam.pdf)
+- Rebecca Taft, Essam Mansour, Marco Serafini, Jennie Duggan, Aaron J. Elmore, Ashraf Aboulnaga, Andrew Pavlo, Michael Stonebraker: [E-Store: Fine-Grained Elastic Partitioning for Distributed Transaction Processing](http://dl.acm.org/citation.cfm?id=2735514). The Proceedings of the VLDB Endowment (PVLDB) 8(3), 2014. [PDF](/publications/paper/vldb15-estore-essam.pdf)
 
-- Marco Serafini, Essam Mansour, Ashraf Aboulnaga, Kenneth Salem, Taha Rafiq, Umar Farooq Minhas: [Accordion: Elastic Scalability for Database Systems Supporting Distributed Transactions](http://dl.acm.org/citation.cfm?id=2732979&CFID=605881404&CFTOKEN=68506341). The Proceedings of the VLDB Endowment (PVLDB) 7(12), 2014. [PDF](/publications/paper/vldb14-Accordion-essam.pdf)
+- Marco Serafini, Essam Mansour, Ashraf Aboulnaga, Kenneth Salem, Taha Rafiq, Umar Farooq Minhas: [Accordion: Elastic Scalability for Database Systems Supporting Distributed Transactions](http://dl.acm.org/citation.cfm?id=2732979). The Proceedings of the VLDB Endowment (PVLDB) 7(12), 2014. [PDF](/publications/paper/vldb14-Accordion-essam.pdf)
 
-- Majed Sahli, Essam Mansour, Panos Kalnis: [ACME: A scalable parallel system for extracting frequent patterns from a very long sequence](http://dl.acm.org/citation.cfm?id=2691549&CFID=605881404&CFTOKEN=68506341). VLDB Journal 23(6), 2014. [PDF](/publications/paper/vldbj14-ACME-essam.pdf)
+- Majed Sahli, Essam Mansour, Panos Kalnis: [ACME: A scalable parallel system for extracting frequent patterns from a very long sequence](http://dl.acm.org/citation.cfm?id=2691549). VLDB Journal 23(6), 2014. [PDF](/publications/paper/vldbj14-ACME-essam.pdf)
 
-- Essam Mansour, Ahmed El-Roby, Aron Ahmadia, Panos Kalnis, Ashraf Aboulnaga. [RACE: a scalable and elastic parallel system for discovering repeats in very long sequences](http://dl.acm.org/citation.cfm?id=2536214&CFID=605881404&CFTOKEN=68506341). The Proceedings of the VLDB Endowment (PVLDB), 2013. [PDF](/publications/paper/vldb13-RACE-essam.pdf)
+- Essam Mansour, Ahmed El-Roby, Aron Ahmadia, Panos Kalnis, Ashraf Aboulnaga. [RACE: a scalable and elastic parallel system for discovering repeats in very long sequences](http://dl.acm.org/citation.cfm?id=2536214). The Proceedings of the VLDB Endowment (PVLDB), 2013. [PDF](/publications/paper/vldb13-RACE-essam.pdf)
 
-- Essam Mansour, Amin Allam, Spiros Skiadopoulos, and Panos Kalnis. [ERA: Efficient Serial and Parallel Suffix Tree Construction for Very Long Strings](http://dl.acm.org/citation.cfm?id=2047490&CFID=605881404&CFTOKEN=68506341). In the volume 5 of Proceedings of the VLDB Endowment (PVLDB), 2011. [PDF](/publications/paper/vldb12-ERA-essam.pdf)
+- Essam Mansour, Amin Allam, Spiros Skiadopoulos, and Panos Kalnis. [ERA: Efficient Serial and Parallel Suffix Tree Construction for Very Long Strings](http://dl.acm.org/citation.cfm?id=2047490). In the volume 5 of Proceedings of the VLDB Endowment (PVLDB), 2011. [PDF](/publications/paper/vldb12-ERA-essam.pdf)
 
 - Hagen Höpfner, Essam Mansour, Daniela Nicklas: [Review of Data Management Mechanisms on Mobile Devices](/publications/paper/itit.2009.0526.pdf). it - Information Technology 51(2): 79-84 (2009)
 
@@ -28,7 +28,7 @@ Work from before the move to knowledge graphs and agentic AI: elastic OLTP, fede
 
 - Majed Sahli, Essam Mansour, Tariq Alturkestani, Panos Kalnis: [Automatic tuning of bag-of-tasks applications](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7113338). International Conference on Data Engineering (ICDE), 2015. [PDF](/publications/paper/icde15-APlug-essam.pdf)
 
-- Majed Sahli, Essam Mansour and Panos Kalnis. [Parallel Motif Extraction from Very Long Sequences](http://dl.acm.org/citation.cfm?id=2505575&CFID=605881404&CFTOKEN=68506341). In Proceedings of the 22nd ACM International Conference on Information and Knowledge Management (CIKM), San Francisco, California, USA, 2013. [PDF](/publications/paper/cikm13-motif-essam.pdf)
+- Majed Sahli, Essam Mansour and Panos Kalnis. [Parallel Motif Extraction from Very Long Sequences](http://dl.acm.org/citation.cfm?id=2505575). In Proceedings of the 22nd ACM International Conference on Information and Knowledge Management (CIKM), San Francisco, California, USA, 2013. [PDF](/publications/paper/cikm13-motif-essam.pdf)
 
 - Essam Mansour and Hagen Höpfner. [An Approach to Detecting Relevant Updates to Cached Data Using XML and Active Databases](http://dl.acm.org/citation.cfm?doid=1516360.1516451). In Proceedings of the 12th International Conference on Extending Database Technology (EDBT), 2009. [PDF](/publications/paper/edbt09-DRUpE-essam.pdf)
 
@@ -76,7 +76,7 @@ Work from before the move to knowledge graphs and agentic AI: elastic OLTP, fede
 
 - Essam Mansour, Andrei Vlad Sambra, Sandro Hawke, Maged Zereba, Sarven Capadisli, Abdurrahman Ghanem, Ashraf Aboulnaga, Tim Berners-Lee: [A Demonstration of the Solid Platform for Social Web Applications](/publications/paper/www16-solid-essam.pdf). [WWW](http://dl.acm.org/citation.cfm?doid=2872518.2890529), 2016. 
 
-- Majed Sahli, Essam Mansour, Panos Kalnis: [StarDB: A Large-Scale DBMS for Strings](http://dl.acm.org/citation.cfm?id=2824082&CFID=605881404&CFTOKEN=68506341). The Proceedings of the VLDB Endowment (PVLDB) 8(12), 2015. [PDF](/publications/paper/vldb15-stardb-essam.pdf)
+- Majed Sahli, Essam Mansour, Panos Kalnis: [StarDB: A Large-Scale DBMS for Strings](http://dl.acm.org/citation.cfm?id=2824082). The Proceedings of the VLDB Endowment (PVLDB) 8(12), 2015. [PDF](/publications/paper/vldb15-stardb-essam.pdf)
 
 ## Technical Reports 
 
