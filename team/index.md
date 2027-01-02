@@ -2,7 +2,7 @@
 title: Team
 description: "Current members of the CoDS Lab at Concordia University, and alumni with their current positions in academia and industry."
 heading: "Team"
-lede: "The Concordia Data Systems (CoDS) Lab: four PhD students, two MSc students (one incoming) and one undergraduate researcher. Photos are on the <a href=\"https://codslab.ca/people/\">lab website</a>."
+lede: "The Concordia Data Systems (CoDS) Lab: four PhD students, two MSc students and one undergraduate researcher. Photos are on the <a href=\"https://codslab.ca/people/\">lab website</a>."
 ---
 
 {%- comment %} Topic strings may end in "(co-supervised with X)"; that part is shown on its own line. {% endcomment %}

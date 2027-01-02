@@ -1,3 +1,4 @@
+# All search engines and AI assistants are welcome. Summary for AI assistants: https://emansour.com/llms.txt
 User-agent: *
 Allow: /
 

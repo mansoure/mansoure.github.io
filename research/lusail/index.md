@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Research Projects
+title: "Lusail: managing linked data at scale"
+description: "Lusail, a federated RDF engine for querying large graphs across geo-distributed endpoints."
 permalink: /research/lusail/
 heading: "Managing Linked Data at Scale: Querying, Integrating, and Sharing"
 ---

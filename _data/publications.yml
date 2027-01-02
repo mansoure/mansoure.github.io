@@ -26,7 +26,7 @@
       title: "Chatty-KG: A Multi-Agent AI System for On-Demand Conversational Question Answering over Knowledge Graphs"
       venue: "Proceedings of the ACM on Management of Data (SIGMOD)"
       year: 2026
-      links: [ { l: arXiv, u: "https://arxiv.org/abs/2511.20940" }, { l: Code, u: "https://github.com/CoDS-GCS/Chatty-KG" } ]
+      links: [ { l: ACM, u: "https://doi.org/10.1145/3786632" }, { l: arXiv, u: "https://arxiv.org/abs/2511.20940" }, { l: Code, u: "https://github.com/CoDS-GCS/Chatty-KG" } ]
     - id: A5
       authors: "Ahmed Aly*, Essam Mansour, Amr Youssef"
       title: "OCR-APT: Reconstructing APT Stories from Audit Logs using Subgraph Anomaly Detection and LLMs"
@@ -48,7 +48,7 @@
       title: "ReSequel: Robust LLM-assisted Query Rewriting and Optimization using Templatization and Sampling"
       venue: "PVLDB (VLDB 2026)"
       year: 2026
-      links: [ { l: arXiv, u: "https://arxiv.org/abs/2606.20853" }, { l: Code, u: "https://github.com/CoDS-GCS/ReSequel" } ]
+      links: [ { l: PDF, u: "https://www.vldb.org/pvldb/vol19/p2880-fathollahzadeh.pdf" }, { l: arXiv, u: "https://arxiv.org/abs/2606.20853" }, { l: Code, u: "https://github.com/CoDS-GCS/ReSequel" } ]
     - id: L2
       authors: "Hussein Abdallah*, Ibrahim Abdelaziz, Panos Kalnis, Essam Mansour"
       title: "Leveraging LLM-GNN Integration for Open-World Question Answering over Knowledge Graphs"

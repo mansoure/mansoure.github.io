@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Research Projects
+title: "Large-scale analytics on strings"
+description: "ERA, RACE, ACME and StarDB, parallel indexing and analytics for very large string datasets."
 permalink: /research/starDB/
 heading: "Large-scale Analytics on Strings"
 ---
@@ -8,7 +9,7 @@ heading: "Large-scale Analytics on Strings"
 
 
 
-Stings are common datasets in a variety of applications such as bioinformatics,
+Strings are common datasets in a variety of applications such as bioinformatics,
 time series analysis, clustering, text editing, log analysis, and data compression. 
 There is an explosion in the production of string datasets. Analytics on strings are computationally demanding. Most of the existing solutions are not designed to utilize large computing infrastructures. Therefore, these solutions are limited to small datasets. 
 
@@ -31,16 +32,16 @@ I was a co-supervisor for KAUST students, who contributed to this project.
 
 ## Publications
 
-- Majed Sahli, Essam Mansour, Panos Kalnis: [StarDB: A Large-Scale DBMS for Strings](http://dl.acm.org/citation.cfm?id=2824082&CFID=605881404&CFTOKEN=68506341). The Proceedings of the VLDB Endowment (PVLDB) 8(12), 2015. [PDF](/publications/paper/vldb15-stardb-essam.pdf)
+- Majed Sahli, Essam Mansour, Panos Kalnis: [StarDB: A Large-Scale DBMS for Strings](http://dl.acm.org/citation.cfm?id=2824082). The Proceedings of the VLDB Endowment (PVLDB) 8(12), 2015. [PDF](/publications/paper/vldb15-stardb-essam.pdf)
 
 - Majed Sahli, Essam Mansour, Tariq Alturkestani, Panos Kalnis: [Automatic tuning of bag-of-tasks applications](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7113338). International Conference on Data Engineering (ICDE), 2015. [PDF](/publications/paper/icde15-APlug-essam.pdf)
 
-- Majed Sahli, Essam Mansour, Panos Kalnis: [ACME: A scalable parallel system for extracting frequent patterns from a very long sequence](http://dl.acm.org/citation.cfm?id=2691549&CFID=605881404&CFTOKEN=68506341). VLDB Journal 23(6), 2014. [PDF](/publications/paper/vldbj14-ACME-essam.pdf)
+- Majed Sahli, Essam Mansour, Panos Kalnis: [ACME: A scalable parallel system for extracting frequent patterns from a very long sequence](http://dl.acm.org/citation.cfm?id=2691549). VLDB Journal 23(6), 2014. [PDF](/publications/paper/vldbj14-ACME-essam.pdf)
 
-- Majed Sahli, Essam Mansour and Panos Kalnis. [Parallel Motif Extraction from Very Long Sequences](http://dl.acm.org/citation.cfm?id=2505575&CFID=605881404&CFTOKEN=68506341). In Proceedings of the 22nd ACM International Conference on Information and Knowledge Management (CIKM), San Francisco, California, USA, 2013. [PDF](/publications/paper/cikm13-motif-essam.pdf)
+- Majed Sahli, Essam Mansour and Panos Kalnis. [Parallel Motif Extraction from Very Long Sequences](http://dl.acm.org/citation.cfm?id=2505575). In Proceedings of the 22nd ACM International Conference on Information and Knowledge Management (CIKM), San Francisco, California, USA, 2013. [PDF](/publications/paper/cikm13-motif-essam.pdf)
 
-- Essam Mansour, Ahmed El-Roby, Aron Ahmadia, Panos Kalnis, Ashraf Aboulnaga. [RACE: a scalable and elastic parallel system for discovering repeats in very long sequences](http://dl.acm.org/citation.cfm?id=2536214&CFID=605881404&CFTOKEN=68506341). The Proceedings of the VLDB Endowment (PVLDB), 2013. [PDF](/publications/paper/vldb13-RACE-essam.pdf)
+- Essam Mansour, Ahmed El-Roby, Aron Ahmadia, Panos Kalnis, Ashraf Aboulnaga. [RACE: a scalable and elastic parallel system for discovering repeats in very long sequences](http://dl.acm.org/citation.cfm?id=2536214). The Proceedings of the VLDB Endowment (PVLDB), 2013. [PDF](/publications/paper/vldb13-RACE-essam.pdf)
 
-- Essam Mansour, Amin Allam, Spiros Skiadopoulos, and Panos Kalnis. [ERA: Efficient Serial and Parallel Suffix Tree Construction for Very Long Strings](http://dl.acm.org/citation.cfm?id=2047490&CFID=605881404&CFTOKEN=68506341). In the volume 5 of Proceedings of the VLDB Endowment (PVLDB), 2011. [PDF](/publications/paper/vldb12-ERA-essam.pdf)
+- Essam Mansour, Amin Allam, Spiros Skiadopoulos, and Panos Kalnis. [ERA: Efficient Serial and Parallel Suffix Tree Construction for Very Long Strings](http://dl.acm.org/citation.cfm?id=2047490). In the volume 5 of Proceedings of the VLDB Endowment (PVLDB), 2011. [PDF](/publications/paper/vldb12-ERA-essam.pdf)
 
 </div>

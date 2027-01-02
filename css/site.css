@@ -1,5 +1,5 @@
 /* emansour.com — simple academic theme, September 2026.
-   White page with an off-white header on every page, closed by a thin rule. One typeface (Source Serif 4, self-hosted), thin rules instead of boxes.
+   White page with an off-white header and footer on every page, closed by thin rules. One typeface (Source Serif 4, self-hosted), thin rules instead of boxes.
    The portrait (rounded corners, soft shadow) is the one framed element on the site.
    Maroon is used for current-page and hover states, role words and the short accent line only.
    January 2027 revision. */
@@ -111,9 +111,14 @@ h1.brand a { text-decoration: none; }
 .rows p { margin: .2rem 0 0; font-size: .95rem; color: var(--sub); max-width: none; }
 .rows .links { display: inline-flex; gap: .9rem; }
 
-/* home: one-line recent strip */
+/* home: recent items, listed beside the label */
 .recently { list-style: none; margin: 0; padding: 1rem 0; border-bottom: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: .35rem 1.75rem; font-size: 1rem; }
 .recently .label { font-weight: 600; }
+@media (min-width: 760.1px) {
+  .recently { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .35rem 1.5rem; }
+  .recently li { grid-column: 2; }
+  .recently .label { grid-column: 1; grid-row: 1; }
+}
 
 /* research thrusts */
 .thrust { padding: 1.5rem 0 .5rem; border-top: 1px solid var(--rule); max-width: var(--measure); }
@@ -131,7 +136,7 @@ h1.brand a { text-decoration: none; }
 .jump { font-size: .95rem; color: var(--sub); }
 
 /* definition rows (service), timelines (CV) */
-.kv { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); column-gap: 1.5rem; margin: 0 0 1rem; border-top: 1px solid var(--rule); }
+.kv { display: grid; grid-template-columns: 10rem minmax(0, 1fr); margin: 0 0 1rem; border-top: 1px solid var(--rule); }
 .kv dt, .kv dd { padding: .85rem 0; border-bottom: 1px solid var(--rule); margin: 0; }
 .kv dt { color: var(--sub); font-size: .9rem; padding-top: 1rem; }
 .timeline { list-style: none; padding: 0; margin: 0 0 1rem; border-top: 1px solid var(--rule); }
@@ -143,8 +148,8 @@ h1.brand a { text-decoration: none; }
 .prose h1 { font-size: 2rem; margin: 0 0 1rem; }
 
 /* ---- footer ---- */
-.site-footer { margin-top: 4.5rem; }
-.site-footer .inner { border-top: 1px solid var(--rule); padding: 1.4rem 0 2.5rem; font-size: .92rem; color: var(--sub); }
+.site-footer { margin-top: 4.5rem; max-width: none; background: var(--band); border-top: 1px solid var(--band-rule); }
+.site-footer .inner { max-width: var(--wrap); margin: 0 auto; padding: 1.8rem 0 2rem; font-size: .92rem; color: var(--sub); }
 .site-footer p { margin: 0 0 .5rem; }
 .site-footer .links { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
 .site-footer .links a { color: var(--ink); }

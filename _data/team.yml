@@ -9,7 +9,7 @@ phd:
 
 msc:
   - { name: Farbod Aminnezhad, linkedin: "https://www.linkedin.com/in/farbod-aminnezhad-3a3315355/", role: MSc, topic: "Action contracts and governed mediation for agents", until: "2026 to 2028", work: "" }
-  - { name: Ruochen Qiao, linkedin: "https://www.linkedin.com/in/qiaorch/", role: MSc, topic: "Testing and verification of agentic systems", until: "incoming", work: "" }
+  - { name: Ruochen Qiao, linkedin: "https://www.linkedin.com/in/qiaorch/", role: MSc, topic: "Testing and verification of agentic systems", until: "2027 to 2029", work: "" }
 
 undergrad:
   - { name: Ana Rostam, linkedin: "https://www.linkedin.com/in/ana-rostam-372754328/", role: Undergraduate, topic: "Agentic workflow automation (co-supervised with Abdelghny Orogat)", until: "", work: "MAFBench" }

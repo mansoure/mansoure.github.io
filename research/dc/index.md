@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Research Projects
+title: "The Data Civilizer System"
+description: "Data Civilizer, an end-to-end system for data discovery, integration and cleaning in large enterprises. A joint project of QCRI and MIT CSAIL."
 permalink: /research/dc/
 heading: "The Data Civilizer System"
 ---

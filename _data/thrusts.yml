@@ -20,5 +20,5 @@
   people:
     - { name: "Ahmed Aly", role: "PhD, co-supervised with Amr Youssef" }
     - { name: "Farbod Aminnezhad", role: "MSc" }
-    - { name: "Ruochen Qiao", role: "MSc, incoming" }
+    - { name: "Ruochen Qiao", role: "MSc" }
   systems: "OCR-APT, MEGR-APT"
