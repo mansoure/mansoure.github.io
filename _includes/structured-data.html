@@ -1,0 +1,35 @@
+
+{%- comment -%} Facts for search engines and AI assistants (schema.org). Papers and systems come from _data. {%- endcomment -%}
+{%- if page.home %}
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://emansour.com/#site","url":"https://emansour.com/","name":"Essam Mansour","inLanguage":"en","publisher":{"@id":"https://emansour.com/#person"}},
+{"@type":"ProfilePage","@id":"https://emansour.com/#page","url":"https://emansour.com/","name":{{ page.title | jsonify }},"isPartOf":{"@id":"https://emansour.com/#site"},"dateModified":"{{ site.time | date: '%Y-%m-%d' }}","mainEntity":{"@id":"https://emansour.com/#person"}},
+{"@type":"Person","@id":"https://emansour.com/#person","name":"Essam Mansour","url":"https://emansour.com/","image":"https://emansour.com/images/essam-2026-studio.jpg","jobTitle":"Associate Professor of Computer Science","description":{{ page.description | jsonify }},
+"worksFor":{"@type":"CollegeOrUniversity","name":"Concordia University","url":"https://www.concordia.ca/","address":{"@type":"PostalAddress","addressLocality":"Montreal","addressRegion":"QC","addressCountry":"CA"}},
+"affiliation":{"@type":"ResearchOrganization","@id":"https://codslab.ca/#lab","name":"Concordia Data Systems (CoDS) Lab","url":"https://codslab.ca/"},
+"alumniOf":[{"@type":"CollegeOrUniversity","name":"Technological University Dublin"},{"@type":"CollegeOrUniversity","name":"Cairo University"}],
+"knowsAbout":["AI agents","data systems","agent memory","agent harnesses","database systems","knowledge graphs","query optimization","graph neural networks","verification, safety and security of agentic systems"],
+"award":["SIGMOD 2025 Distinguished Reviewer","PVLDB 2018 Distinguished Reviewer"],
+"sameAs":["https://orcid.org/0000-0001-6851-6351","https://scholar.google.com/citations?user=dqgckDgAAAAJ","https://dblp.org/pid/m/EssamMansour.html","https://github.com/mansoure","https://github.com/CoDS-GCS","https://www.linkedin.com/in/emansour"]}
+]}
+  </script>
+{%- elsif page.url == '/publications/' %}
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{%- assign first = true -%}
+{%- for g in site.data.publications -%}{%- for p in g.items -%}
+{%- unless first %},{% endunless -%}{%- assign first = false %}
+{"@type":"ScholarlyArticle","headline":{{ p.title | jsonify }},"datePublished":"{{ p.year }}","isPartOf":{"@type":"PublicationIssue","name":{{ p.venue | jsonify }}},"author":[{%- assign as = p.authors | remove: '*' | split: ', ' -%}{%- for a in as -%}{"@type":"Person","name":{{ a | jsonify }}{% if a == 'Essam Mansour' %},"@id":"https://emansour.com/#person"{% endif %}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]{% if p.links[0] %},"url":{{ p.links[0].u | absolute_url | jsonify }}{% endif %}}
+{%- endfor -%}{%- endfor %}
+]}
+  </script>
+{%- elsif page.url == '/systems/' %}
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{%- for s in site.data.systems %}
+{"@type":"SoftwareSourceCode","name":{{ s.name | jsonify }},"description":{{ s.desc | jsonify }},"codeRepository":{{ s.code | jsonify }},"citation":{{ s.paper | jsonify }},"author":{"@id":"https://emansour.com/#person","@type":"Person","name":"Essam Mansour"}}{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+]}
+  </script>
+{%- endif %}
