@@ -1,7 +1,7 @@
 ---
 layout: default
 home: true
-title: "Essam Mansour: data systems for AI agents"
+title: "Essam Mansour, Concordia University: data systems for AI agents"
 description: "Essam Mansour, Associate Professor at Concordia University, Montreal. He builds data systems that let AI agents work on data safely, correctly and at low cost."
 ---
 
@@ -14,7 +14,7 @@ description: "Essam Mansour, Associate Professor at Concordia University, Montre
 </ul>
 
 <h2>What we work on</h2>
-<p>AI agents need what applications got from databases: a governed data layer for what they learn, share, and do. We build data systems that let agents work on an organization's data safely, correctly, and at low cost. One line guides the program: fix the model, engineer the harness, govern the knowledge. We release our systems open source through <a href="https://github.com/CoDS-GCS">CoDS-GCS</a>.</p>
+<p>AI agents need what applications got from databases: a governed data layer for what they learn, share, and do. We build data systems that let agents work on an organization’s data safely, correctly, and at low cost. One line guides the program: fix the model, engineer the harness, govern the knowledge. We release our systems open source through <a href="https://github.com/CoDS-GCS">CoDS-GCS</a>.</p>
 <ul class="rows plain">
 {%- for t in site.data.thrusts %}
   <li><a class="name" href="/research/#{{ t.id }}">{{ t.title }}</a><span class="d">{{ t.short }}</span></li>

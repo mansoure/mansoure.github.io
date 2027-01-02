@@ -1,0 +1,40 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# Essam Mansour
+
+> Essam Mansour is a tenured Associate Professor of Computer Science at Concordia University in Montreal, Canada, and the head of the Concordia Data Systems (CoDS) Lab. He builds data systems that let AI agents work on an organization’s data safely, correctly and at low cost.
+
+Current roles: Demonstration PC Co-Chair of VLDB 2027 and Editor of the ACM SIGMOD Blog. He was General Co-Chair of IEEE ICDE 2026.
+
+## Research
+{% for t in site.data.thrusts %}
+- [{{ t.title }}](https://emansour.com/research/#{{ t.id }}): {{ t.short }}
+{%- endfor %}
+
+## Systems and benchmarks
+{% for s in site.data.systems %}
+- [{{ s.name }}]({{ s.code }}) ({{ s.venue }}): {{ s.desc }} Paper: {{ s.paper }}
+{%- endfor %}
+
+## Selected publications
+{% for g in site.data.publications %}{% for p in g.items %}
+- {{ p.title }}. {{ p.authors | remove: '*' }}. {{ p.venue }}, {{ p.year }}.{% if p.links[0] %} {{ p.links[0].u | absolute_url }}{% endif %}
+{%- endfor %}{% endfor %}
+
+## Pages
+
+- [Research](https://emansour.com/research/)
+- [Systems and benchmarks](https://emansour.com/systems/)
+- [Publications](https://emansour.com/publications/)
+- [Team](https://emansour.com/team/)
+- [Service and leadership](https://emansour.com/service/)
+- [News](https://emansour.com/news/)
+- [CV](https://emansour.com/cv/)
+- [Contact and recruitment](https://emansour.com/contact/)
+- [CoDS Lab](https://codslab.ca/)
+- [Google Scholar](https://scholar.google.com/citations?user=dqgckDgAAAAJ)
+- [DBLP](https://dblp.org/pid/m/EssamMansour.html)
+- [ORCID](https://orcid.org/0000-0001-6851-6351)
