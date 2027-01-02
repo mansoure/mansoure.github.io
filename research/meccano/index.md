@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Research Projects
+title: "Linked data at scale: query, integrate and share"
+description: "Querying, integrating and sharing linked data across geo-distributed RDF engines."
 permalink: /research/meccano/
 heading: "Managing Linked Data at Scale: Querying, Integrating, and Sharing"
 ---
