@@ -50,7 +50,7 @@
   venue: EMNLP 2025 (main)
   short: "knowledge-grounded RAG for exploratory data analysis and visualization."
   desc: "Knowledge-grounded RAG for exploratory data analysis and visualization; a reliable, cost-effective alternative to large-model EDA."
-  note: "Released in Google's own GitHub organization."
+  note: "Released in Google’s own GitHub organization."
   code: https://github.com/google/ragvis
   paper: https://aclanthology.org/2025.emnlp-main.836.pdf
 - id: catdb
